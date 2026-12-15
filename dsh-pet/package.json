@@ -1,6 +1,6 @@
 {
   "name": "dsh-pet",
-  "version": "0.4.9-plus.12",
+  "version": "0.4.9-plus.13",
   "description": "dsh-pet 改进版（基于 PC2005-cloud/dsh-pet）：换段无闪烁、循环状态（坐一会儿再起来 / 等确认时坐着）、漫游范围、没人理自己睡、精简菜单、macOS 硬件解码。",
   "icon": "assets/logo.png",
   "keywords": [
@@ -129,15 +129,15 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.4",
-    "@deepseek-ai/dsh-agent-default-model": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-connection": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-primitives": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-slots": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-commands": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-credentials": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-home-paths": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-llm": "^0.2.0-rc.1",
+    "@deepseek-ai/dsh-agent-default-model": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-connection": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-commands": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-credentials": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-host-webserver": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.2.0-rc.1 <0.4.0-0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },

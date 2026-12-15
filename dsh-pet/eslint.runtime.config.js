@@ -55,6 +55,11 @@ const browserGlobals = {
   URLSearchParams: 'readonly',
   AbortController: 'readonly',
   AbortSignal: 'readonly',
+  // 导入干员（importer/page.js）：在渲染端把帧编码成 WebM
+  OffscreenCanvas: 'readonly',
+  VideoEncoder: 'readonly',
+  VideoFrame: 'readonly',
+  TextEncoder: 'readonly',
 };
 
 /**
@@ -63,6 +68,7 @@ const browserGlobals = {
  */
 const scriptGlobals = {
   // constants.js
+  params: 'readonly',
   S: 'readonly',
   CONFIG: 'readonly',
   config: 'writable',
@@ -105,6 +111,8 @@ const scriptGlobals = {
   playClickSound: 'readonly',
   // events.js
   startLoops: 'readonly',
+  // importer/webm-mux.js（importer/page.html 先于 page.js 加载）
+  DshWebmMux: 'readonly',
 };
 
 export default defineConfig([
